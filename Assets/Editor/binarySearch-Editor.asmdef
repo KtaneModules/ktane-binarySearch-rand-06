@@ -1,0 +1,10 @@
+{
+  "name": "binarySearch-Editor",
+  "references": [
+    "binarySearch"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
